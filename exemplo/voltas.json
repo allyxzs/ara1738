@@ -1,0 +1,64 @@
+{
+ "rounds": [
+  {
+   "date": "2026-08-02",
+   "courseRating": 71.2,
+   "slope": 128,
+   "score": 88
+  },
+  {
+   "date": "2026-08-16",
+   "courseRating": 70.5,
+   "slope": 121,
+   "score": 86
+  },
+  {
+   "date": "2026-08-30",
+   "courseRating": 72.1,
+   "slope": 133,
+   "score": 90
+  },
+  {
+   "date": "2026-09-13",
+   "courseRating": 69.8,
+   "slope": 118,
+   "score": 84
+  },
+  {
+   "date": "2026-09-27",
+   "courseRating": 71.2,
+   "slope": 128,
+   "score": 85
+  },
+  {
+   "date": "2026-10-11",
+   "courseRating": 70.9,
+   "slope": 125,
+   "score": 87
+  },
+  {
+   "date": "2026-10-25",
+   "courseRating": 72.4,
+   "slope": 136,
+   "score": 91
+  },
+  {
+   "date": "2026-11-08",
+   "courseRating": 70.5,
+   "slope": 121,
+   "score": 83
+  },
+  {
+   "date": "2026-11-22",
+   "courseRating": 71.6,
+   "slope": 130,
+   "score": 86
+  },
+  {
+   "date": "2026-12-06",
+   "courseRating": 70.1,
+   "slope": 119,
+   "score": 84
+  }
+ ]
+}
